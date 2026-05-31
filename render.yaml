@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: gnl
+    env: node
+    rootDir: server
+    buildCommand: npm install
+    startCommand: npx tsx src/index.ts
+    plan: free
+    envVars:
+      - key: PORT
+        value: "10000"
+    disk:
+      name: sqlite-data
+      mountPath: /opt/render/project/src/server
+      sizeGB: 1

@@ -1,0 +1,6 @@
+node_modules
+dist
+data.db
+*.apk
+android
+.DS_Store

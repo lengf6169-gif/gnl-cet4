@@ -1,0 +1,732 @@
+[
+  {
+    "day_number": 1,
+    "phase": 1,
+    "module": "listening",
+    "title": "🎧 听力技巧 -- B站烤鸭TV视听一致",
+    "description": "B站搜索「烤鸭TV 四级听力」学习视听一致：纵向审题排除重复词→横向划实词→默念发音。重点看前两个视频。",
+    "planned_minutes": 60,
+    "sort_order": 1,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 1,
+    "phase": 1,
+    "module": "listening",
+    "title": "🎧 听力真题精练 -- 2021年6月",
+    "description": "25分钟做题+35分钟精听复盘：盲听→对照原文标信号词(but/however/so)→0.75倍速跟读→原速再听。重点抓听力篇章(10题×14.2分)。",
+    "planned_minutes": 60,
+    "sort_order": 2,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 1,
+    "phase": 1,
+    "module": "reading",
+    "title": "📖 阅读技巧 -- 先题后文+做题顺序",
+    "description": "学习三大原则：仔细阅读→长篇匹配→选词填空的做题顺序；先题后文定位法；不选绝对化词汇(only/must/never)。",
+    "planned_minutes": 30,
+    "sort_order": 3,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 1,
+    "phase": 1,
+    "module": "reading",
+    "title": "📖 仔细阅读真题精练 ×2篇",
+    "description": "计时16分钟完成2篇仔细阅读，用先题后文方法。每題14.2分，是阅读的得分核心。",
+    "planned_minutes": 25,
+    "sort_order": 4,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 1,
+    "phase": 1,
+    "module": "writing",
+    "title": "✍️ 写作模板背诵 -- 三段式框架",
+    "description": "背诵万能三段式模板并默写：开头(现象+观点)→中间(Firstly/Secondly/In addition)→结尾(Therefore/Only in this way)。",
+    "planned_minutes": 30,
+    "sort_order": 5,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 1,
+    "phase": 1,
+    "module": "translation",
+    "title": "🌏 翻译技巧 -- 三步翻译法",
+    "description": "学习三步法：找主干(主谓宾)→补修饰(定语/状语)→通读检查。核心：宁可写简单句也不写语法错误的复杂句。",
+    "planned_minutes": 20,
+    "sort_order": 6,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 1,
+    "phase": 1,
+    "module": "vocabulary",
+    "title": "📝 核心词汇 Day 1 -- 听力场景词(30词)",
+    "description": "场景分类记忆：校园(assignment/semester/lecture)、职场(promotion/interview)、旅行(reservation/flight)。每词默念3遍+造极简句。早晚各17分钟。",
+    "planned_minutes": 35,
+    "sort_order": 7,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 1,
+    "phase": 1,
+    "module": "listening",
+    "title": "🎧 加练 -- 听力篇章专项",
+    "description": "连续做3套真题的Section C(听力篇章)，训练信号词敏感度。周末有额外时间深入练习。",
+    "planned_minutes": 60,
+    "sort_order": 8,
+    "is_weekend_only": 1
+  },
+  {
+    "day_number": 1,
+    "phase": 1,
+    "module": "review",
+    "title": "📋 今日错题复盘",
+    "description": "回顾今天所有错题：听力信号词漏听？阅读同义替换误判？写下改进措施。",
+    "planned_minutes": 30,
+    "sort_order": 9,
+    "is_weekend_only": 1
+  },
+  {
+    "day_number": 1,
+    "phase": 1,
+    "module": "vocabulary",
+    "title": "📝 词汇加练 -- 周末复习强化",
+    "description": "周末增加30分钟词汇复习。遮住中文快速反应含义，标记遗忘词加入明日复习清单。",
+    "planned_minutes": 30,
+    "sort_order": 10,
+    "is_weekend_only": 1
+  },
+  {
+    "day_number": 2,
+    "phase": 1,
+    "module": "listening",
+    "title": "🎧 听力技巧 -- 烤鸭TV同转训练",
+    "description": "继续烤鸭TV剩余视频：同义替换敏感度(excited→excitement, big→large→massive)。学习正确vs错误选项特征。",
+    "planned_minutes": 60,
+    "sort_order": 1,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 2,
+    "phase": 1,
+    "module": "listening",
+    "title": "🎧 听力真题精练 -- 2021年12月",
+    "description": "25分钟做题+35分钟精听复盘。重点练习短篇新闻开头主旨和长对话一问一答换题信号。",
+    "planned_minutes": 60,
+    "sort_order": 2,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 2,
+    "phase": 1,
+    "module": "reading",
+    "title": "📖 长篇匹配技巧 + 真题精练",
+    "description": "学习长篇匹配：先读题干划专有名词/数字→扫读段落首尾句→匹配同义替换。计时10分钟练习1篇。每题7.1分，是送分题。",
+    "planned_minutes": 25,
+    "sort_order": 3,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 2,
+    "phase": 1,
+    "module": "reading",
+    "title": "📖 仔细阅读精练 ×2篇",
+    "description": "继续计时16分钟练2篇仔细阅读，重点识别干扰项：偷换概念、过度推理、绝对化表述。",
+    "planned_minutes": 25,
+    "sort_order": 4,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 2,
+    "phase": 1,
+    "module": "writing",
+    "title": "✍️ 写作仿写 -- 2022年真题",
+    "description": "套用三段式模板仿写1篇真题作文。使用高级替换词：important→crucial，many→numerous。写完后对照范文修改。",
+    "planned_minutes": 25,
+    "sort_order": 5,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 2,
+    "phase": 1,
+    "module": "translation",
+    "title": "🌏 翻译真题精练 ×1篇",
+    "description": "完成1篇真题翻译(计时30分钟)，对照答案复盘。积累5个主题词汇。重点：传统文化(Spring Festival, tea culture)。",
+    "planned_minutes": 25,
+    "sort_order": 6,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 2,
+    "phase": 1,
+    "module": "vocabulary",
+    "title": "📝 核心词汇 Day 2 -- 阅读高频词(30词)",
+    "description": "阅读文章高频词：analyze/approach/conclude/evidence/factor。按语义场景分类，组合成语块。早晚各17分钟。",
+    "planned_minutes": 35,
+    "sort_order": 7,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 2,
+    "phase": 1,
+    "module": "listening",
+    "title": "🎧 加练 -- B站四级听力邪修大法",
+    "description": "B站搜索「四级听力邪修大法」基础差速成技巧。用2022年6月真题逐句精听。",
+    "planned_minutes": 60,
+    "sort_order": 8,
+    "is_weekend_only": 1
+  },
+  {
+    "day_number": 2,
+    "phase": 1,
+    "module": "review",
+    "title": "📋 前两日错题归档",
+    "description": "建立错题档案：「错误类型+对应考点+改进方法」。如：听力数字漏听→强化信号词后信息抓取。",
+    "planned_minutes": 30,
+    "sort_order": 9,
+    "is_weekend_only": 1
+  },
+  {
+    "day_number": 2,
+    "phase": 1,
+    "module": "vocabulary",
+    "title": "📝 词汇加练 -- Day1词汇复习",
+    "description": "遮住中文快速反应Day1的30个词，标记遗忘词。不熟悉的词明天再次加入复习清单。",
+    "planned_minutes": 30,
+    "sort_order": 10,
+    "is_weekend_only": 1
+  },
+  {
+    "day_number": 3,
+    "phase": 1,
+    "module": "listening",
+    "title": "🎧 听力技巧巩固 + 2022年6月真题",
+    "description": "25分钟做题+25分钟复盘。重点看but/however/actually后面的句子，这些位置75%是答案。",
+    "planned_minutes": 50,
+    "sort_order": 1,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 3,
+    "phase": 1,
+    "module": "reading",
+    "title": "📖 三题型混合练习",
+    "description": "做1套完整阅读(选词+长篇+仔细)，严格计时31分钟。做完对答案+整理同义替换词库。",
+    "planned_minutes": 45,
+    "sort_order": 2,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 3,
+    "phase": 1,
+    "module": "writing",
+    "title": "✍️ 模板默写 + 高级句型",
+    "description": "默写模板(5分钟内)。积累5个高级句型：倒装句(Only in this way can we...)、强调句(It is...that...)。",
+    "planned_minutes": 25,
+    "sort_order": 3,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 3,
+    "phase": 1,
+    "module": "translation",
+    "title": "🌏 翻译真题 ×1篇",
+    "description": "计时30分钟完成1篇。积累现代发展主题词：high-speed rail, mobile payment, sharing economy, rural revitalization。",
+    "planned_minutes": 25,
+    "sort_order": 4,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 3,
+    "phase": 1,
+    "module": "vocabulary",
+    "title": "📝 核心词汇 Day 3 -- 逻辑衔接词(30词)",
+    "description": "therefore/however/moreover/nevertheless/furthermore/despite/although/whereas/regarding/consequently。必须能1秒内反应含义。",
+    "planned_minutes": 35,
+    "sort_order": 5,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 3,
+    "phase": 1,
+    "module": "review",
+    "title": "📋 今日错题5分钟回顾",
+    "description": "快速回顾今日错题，确认每个错题都知道正确答案和原因。",
+    "planned_minutes": 20,
+    "sort_order": 6,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 4,
+    "phase": 1,
+    "module": "listening",
+    "title": "🎧 听力真题精练 -- 2022年12月",
+    "description": "25分钟做题+25分钟复盘。开始练边听边涂答题卡，适应真实考试节奏。",
+    "planned_minutes": 50,
+    "sort_order": 1,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 4,
+    "phase": 1,
+    "module": "reading",
+    "title": "📖 仔细阅读专项 ×3篇",
+    "description": "仔细阅读每题14.2分是核心中的核心。计时24分钟做3篇，目标每篇错≤1题。",
+    "planned_minutes": 40,
+    "sort_order": 2,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 4,
+    "phase": 1,
+    "module": "writing",
+    "title": "✍️ 写作模板强化 + 热门话题构思",
+    "description": "构思2个高频话题的论点论据：AI对学习的影响、大学生时间管理。练习开头的快速写作。",
+    "planned_minutes": 25,
+    "sort_order": 3,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 4,
+    "phase": 1,
+    "module": "translation",
+    "title": "🌏 翻译主题词专项 -- 传统文化",
+    "description": "重点背诵：the Belt and Road Initiative, calligraphy, Confucianism, lunar calendar, 24 solar terms。",
+    "planned_minutes": 25,
+    "sort_order": 4,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 4,
+    "phase": 1,
+    "module": "vocabulary",
+    "title": "📝 核心词汇 Day 4 -- 翻译主题词(30词)",
+    "description": "翻译高频主题词：civilization/tradition/architecture/heritage/philosophy/cuisine/rural/urban。",
+    "planned_minutes": 35,
+    "sort_order": 5,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 4,
+    "phase": 1,
+    "module": "review",
+    "title": "📋 第一阶段回顾",
+    "description": "回顾Day1-4所有错题，确认没有遗留的薄弱点。明天开始第二阶段全真模拟。",
+    "planned_minutes": 25,
+    "sort_order": 6,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 5,
+    "phase": 2,
+    "module": "mock_exam",
+    "title": "📋 全真模拟 -- 2022年12月真题",
+    "description": "严格按9:00-11:20模拟：写作30分→听力25分→阅读31分→翻译30分。用答题卡，不查词典不超时。目标：听力对10题，阅读对14题。",
+    "planned_minutes": 150,
+    "sort_order": 1,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 5,
+    "phase": 2,
+    "module": "listening",
+    "title": "🎧 模考听力错题精听",
+    "description": "针对模拟中的听力错题逐句精听。分析：信号词漏听？同义替换未识别？语速跟不上？",
+    "planned_minutes": 25,
+    "sort_order": 2,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 5,
+    "phase": 2,
+    "module": "vocabulary",
+    "title": "📝 核心词汇 Day 5 -- 模考生词提取(30词)",
+    "description": "从今天模考的阅读和听力中提取你实际不会的词。这是最高效的词汇来源！同时复习Day1-2旧词。",
+    "planned_minutes": 25,
+    "sort_order": 3,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 6,
+    "phase": 2,
+    "module": "mock_exam",
+    "title": "📋 全真模拟 -- 2023年6月真题",
+    "description": "完整模拟。注意2023年趋势：听力语速略快，阅读跨学科素材增加。目标：听力对11题，阅读对15题。",
+    "planned_minutes": 150,
+    "sort_order": 1,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 6,
+    "phase": 2,
+    "module": "reading",
+    "title": "📖 模考阅读错题复盘",
+    "description": "整理所有错题的同义替换，建立专属同替词库。分析每个干扰项的错误类型。",
+    "planned_minutes": 25,
+    "sort_order": 2,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 6,
+    "phase": 2,
+    "module": "vocabulary",
+    "title": "📝 核心词汇 Day 6 -- 模考生词提取(30词)",
+    "description": "从今天模考中提取生词+复习Day3旧词。重点关注反复出现的陌生词。",
+    "planned_minutes": 25,
+    "sort_order": 3,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 7,
+    "phase": 2,
+    "module": "mock_exam",
+    "title": "📋 全真模拟 -- 2023年12月真题",
+    "description": "完整模拟。目标：听力对12题，阅读对16题。模拟完立即对答案+计算各模块报道分。",
+    "planned_minutes": 150,
+    "sort_order": 1,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 7,
+    "phase": 2,
+    "module": "listening",
+    "title": "🎧 听力短板专项",
+    "description": "根据前三次模考，针对最弱题型(短篇新闻/长对话/篇章)做专项训练。",
+    "planned_minutes": 25,
+    "sort_order": 2,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 7,
+    "phase": 2,
+    "module": "vocabulary",
+    "title": "📝 核心词汇 Day 7 -- 写作替换词(30词)",
+    "description": "写作高分替换词：important→crucial/essential, many→numerous, good→beneficial。同时复习Day4旧词。",
+    "planned_minutes": 25,
+    "sort_order": 3,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 8,
+    "phase": 2,
+    "module": "mock_exam",
+    "title": "📋 全真模拟 -- 2024年6月真题",
+    "description": "完整模拟。目标：听力对13题，阅读对16题。注意2024趋势：写作应用文占比升至40%。",
+    "planned_minutes": 150,
+    "sort_order": 1,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 8,
+    "phase": 2,
+    "module": "listening",
+    "title": "🎧 听力精听复盘 + 信号词强化",
+    "description": "针对模考听力错题逐句精听。整理所有but/however/actually后面漏听的句子，反复听形成条件反射。",
+    "planned_minutes": 45,
+    "sort_order": 2,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 8,
+    "phase": 2,
+    "module": "reading",
+    "title": "📖 阅读定位速度训练",
+    "description": "练习快速定位：看题干→10秒内找到原文定位句→比对选项。计时训练而非逐字慢读。",
+    "planned_minutes": 30,
+    "sort_order": 3,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 8,
+    "phase": 2,
+    "module": "writing",
+    "title": "✍️ 模板默写 + 应用文专项",
+    "description": "应用文(建议信、演讲稿)近3年考了3次！学习格式模板，仿写1篇建议信和1篇演讲稿。",
+    "planned_minutes": 45,
+    "sort_order": 4,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 8,
+    "phase": 2,
+    "module": "translation",
+    "title": "🌏 翻译真题 ×2篇",
+    "description": "限时60分钟做2篇翻译。重点练长句拆分：中文长句→英文短句组合。",
+    "planned_minutes": 45,
+    "sort_order": 5,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 8,
+    "phase": 2,
+    "module": "vocabulary",
+    "title": "📝 核心词汇 Day 8 -- 综合复习(30词+旧词)",
+    "description": "新增30词(科技主题：digital/artificial/intelligence/platform)。周末加练：复习Day1-7标记的遗忘词。",
+    "planned_minutes": 35,
+    "sort_order": 6,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 8,
+    "phase": 2,
+    "module": "review",
+    "title": "📋 周末深度复盘",
+    "description": "回顾Day5-8四套模考，统计分析：哪个题型错误率最高？哪个模块进步最大？调整后续策略。",
+    "planned_minutes": 30,
+    "sort_order": 7,
+    "is_weekend_only": 1
+  },
+  {
+    "day_number": 9,
+    "phase": 2,
+    "module": "mock_exam",
+    "title": "📋 全真模拟 -- 2024年12月真题",
+    "description": "完整模拟。目标：听力对14题，阅读对17题。这是最新真题，价值最高！",
+    "planned_minutes": 150,
+    "sort_order": 1,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 9,
+    "phase": 2,
+    "module": "listening",
+    "title": "🎧 听力语速适应训练",
+    "description": "用2024年12月真题做1.25倍速泛听，适应更快语速。然后回到原速，会觉得明显变慢了。",
+    "planned_minutes": 45,
+    "sort_order": 2,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 9,
+    "phase": 2,
+    "module": "reading",
+    "title": "📖 仔细阅读冲刺 ×4篇",
+    "description": "用时32分钟连续做4篇仔细阅读(分两组)。目标：4篇总共错≤3题。",
+    "planned_minutes": 45,
+    "sort_order": 3,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 9,
+    "phase": 2,
+    "module": "writing",
+    "title": "✍️ 写作模板终版默写 + 押题准备",
+    "description": "默写模板3遍确保万无一失。准备5个高频话题的万能论据：AI、环保、教育、健康、传统文化。",
+    "planned_minutes": 40,
+    "sort_order": 4,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 9,
+    "phase": 2,
+    "module": "translation",
+    "title": "🌏 翻译主题词总复习",
+    "description": "通读所有翻译高频主题词。做1篇保持手感。重点：一带一路、碳中和、乡村振兴术语必须会拼。",
+    "planned_minutes": 35,
+    "sort_order": 5,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 9,
+    "phase": 2,
+    "module": "vocabulary",
+    "title": "📝 核心词汇 Day 9 -- 易混淆词(30词)",
+    "description": "易混淆词辨析：affect/effect, assure/ensure/insure, principle/principal。周末词汇总量含旧词复习共60分钟。",
+    "planned_minutes": 35,
+    "sort_order": 6,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 9,
+    "phase": 2,
+    "module": "review",
+    "title": "📋 全科错题中期回顾",
+    "description": "回顾全部9天错题笔记，确认每个薄弱点都有针对性提升。明天进入最后冲刺阶段。",
+    "planned_minutes": 30,
+    "sort_order": 7,
+    "is_weekend_only": 1
+  },
+  {
+    "day_number": 10,
+    "phase": 2,
+    "module": "mock_exam",
+    "title": "📋 全真模拟 -- 2025年6月真题（最新）",
+    "description": "最终验收模拟。目标：听力对15题，阅读对18题。报道分应达到400+。如果低于380，后续加精听训练。",
+    "planned_minutes": 150,
+    "sort_order": 1,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 10,
+    "phase": 2,
+    "module": "reading",
+    "title": "📖 阅读错题终极大复盘",
+    "description": "回顾Day5-10所有阅读错题，确认已经掌握干扰项识别模式：偷换概念/过度推理/无中生有。",
+    "planned_minutes": 25,
+    "sort_order": 2,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 10,
+    "phase": 2,
+    "module": "vocabulary",
+    "title": "📝 核心词汇 Day 10 -- 模考生词提取(30词)",
+    "description": "从最后一套模考提取生词+复习前9天所有遗忘词标记。今天过后不再学新词。",
+    "planned_minutes": 25,
+    "sort_order": 3,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 11,
+    "phase": 3,
+    "module": "mock_exam",
+    "title": "🏆 终极全真模拟 -- 混合真题",
+    "description": "用2024-2025年真题混合练习，严格按考试时间模拟。目标：报道分稳定420-450。这是最后的机会检验真实水平。",
+    "planned_minutes": 150,
+    "sort_order": 1,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 11,
+    "phase": 3,
+    "module": "listening",
+    "title": "🎧 听力薄弱题型最后突破",
+    "description": "根据模拟结果，专攻最弱题型连续做3组。重点确保Section C听力篇章(142分)的正确率。",
+    "planned_minutes": 25,
+    "sort_order": 2,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 11,
+    "phase": 3,
+    "module": "vocabulary",
+    "title": "📝 核心词汇 Day 11 -- 纯复习(旧词)",
+    "description": "今天不学新词！全量复习Day1-10所有标记的遗忘词。遮住中文，1秒内反应含义，反应不出的重新标记。",
+    "planned_minutes": 25,
+    "sort_order": 3,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 12,
+    "phase": 3,
+    "module": "mock_exam",
+    "title": "🏆 最后一套全真模拟",
+    "description": "最终模拟。目标：听力≥150，阅读≥150，写译≥128，总分≥428。严格计时模拟真实考试环境。",
+    "planned_minutes": 150,
+    "sort_order": 1,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 12,
+    "phase": 3,
+    "module": "listening",
+    "title": "🎧 听力最终复盘",
+    "description": "分析最后一次模拟的听力错题。用0.75倍速泛听1套真题保持耳感。",
+    "planned_minutes": 25,
+    "sort_order": 2,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 12,
+    "phase": 3,
+    "module": "review",
+    "title": "📋 全科错题最终回顾",
+    "description": "浏览所有错题笔记，确认每道错题都知道正确答案和原因。不再刷新题！",
+    "planned_minutes": 25,
+    "sort_order": 3,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 13,
+    "phase": 3,
+    "module": "review",
+    "title": "📋 全天错题复盘日",
+    "description": "",
+    "planned_minutes": 90,
+    "sort_order": 1,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 13,
+    "phase": 3,
+    "module": "listening",
+    "title": "🎧 泛听保持耳感",
+    "description": "用0.75-1倍速泛听1套听力真题，不做题只感受语速和节奏。",
+    "planned_minutes": 30,
+    "sort_order": 2,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 13,
+    "phase": 3,
+    "module": "writing",
+    "title": "✍️ 写作模板最终默写",
+    "description": "默写写作模板2遍确保条件反射。确保任何情况下都能立即写出来。",
+    "planned_minutes": 20,
+    "sort_order": 3,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 13,
+    "phase": 3,
+    "module": "vocabulary",
+    "title": "📝 核心词汇 Day 13 -- 最终扫读(旧词)",
+    "description": "快速扫读全部学过的高频词。遮住中文1秒内反应。不背新词。标记仍不熟悉的加入明早清单。",
+    "planned_minutes": 30,
+    "sort_order": 4,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 13,
+    "phase": 3,
+    "module": "preparation",
+    "title": "🎒 考试物品准备",
+    "description": "准备：准考证、身份证、2B铅笔×2、橡皮、黑色签字笔×2、耳机(检查电池+备用电池)、手表(非智能)。",
+    "planned_minutes": 30,
+    "sort_order": 5,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 14,
+    "phase": 3,
+    "module": "preparation",
+    "title": "🧘 考前调整日",
+    "description": "上午：通读易忘词清单+默写写作模板2遍。下午：听1套听力真题保持耳感(只泛听不做题)。晚上10点前睡觉。",
+    "planned_minutes": 60,
+    "sort_order": 1,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 14,
+    "phase": 3,
+    "module": "review",
+    "title": "📋 高频词最终扫读",
+    "description": "快速扫读核心高频词。遮住中文1秒内反应。不背新词。",
+    "planned_minutes": 25,
+    "sort_order": 2,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 14,
+    "phase": 3,
+    "module": "writing",
+    "title": "✍️ 写作模板最后一次默写",
+    "description": "快速默写模板确认无误。",
+    "planned_minutes": 15,
+    "sort_order": 3,
+    "is_weekend_only": 0
+  },
+  {
+    "day_number": 14,
+    "phase": 3,
+    "module": "preparation",
+    "title": "💪 心态调整+早睡",
+    "description": "清淡饮食，轻度运动(散步15分钟)。相信自己14天的努力。晚上10:00关灯睡觉。明天加油！🏔️",
+    "planned_minutes": 50,
+    "sort_order": 4,
+    "is_weekend_only": 0
+  }
+]
